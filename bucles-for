@@ -1,0 +1,48 @@
+# ============================================================
+# BUCLES FOR - BÁSICO 1
+# ============================================================
+
+# 1. BÁSICO: números del 0 al 100
+print("=== 1. Básico ===")
+for i in range(101):
+    print(i)
+
+n = 0
+while n <= 100:
+    n +=1
+    print
+# 2. MÚLTIPLES DE 2: entre 2 y 500
+print("\n=== 2. Múltiples de 2 ===")
+for i in range(2, 501, 2):
+    print(i)
+
+# 3. CONTANDO VANILLA ICE
+print("\n=== 3. Contando Vanilla Ice ===")
+for i in range(1, 101):
+    if i % 10 == 0:
+        print("baby")
+    elif i % 5 == 0:
+        print("ice ice")
+    else:
+        print(i)
+
+# 4. WOW. NÚMERO GIGANTE A LA VISTA
+print("\n=== 4. Número gigante ===")
+suma = 0
+for i in range(0, 500_001, 2):
+    suma += i
+print(suma)
+
+# 5. REGRÉSAME AL 3: cuenta regresiva desde 2024 de 3 en 3
+print("\n=== 5. Regrésame al 3 ===")
+for i in range(2024, 0, -3):
+    print(i)
+
+# 6. CONTADOR DINÁMICO
+print("\n=== 6. Contador dinámico ===")
+numInicial = 3
+numFinal = 10
+multiplo = 2
+for i in range(numInicial, numFinal + 1):
+    if i % multiplo == 0:
+        print(i)
